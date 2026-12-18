@@ -63,6 +63,13 @@ public class arjuno {
         int[] WNIprices = {5000, 20000, 10000, 25000, 25000, 150000};
         int[] WNAprices = {5000, 20000, 10000, 25000, 200000, 300000};
     }
+    static void indocetaktiket(String name, int age, String nation, int prices, int priceCount){
+        System.out.println("Nama : " + name);
+        System.out.println("Umur : " + age);
+        System.out.println("Kewarganegaraan : " + nation);
+        System.out.println("Harga : " + prices);
+        System.out.println("Jumlah Tiket : " + priceCount);
+    }
     public static void main(String[] args) {
         Scanner sc = new Scanner (System.in);
         String choice;
