@@ -67,7 +67,6 @@ public class arjuno {
         Scanner sc = new Scanner (System.in);
         String choice;
         
-
         String[][] campName = {{"Goa", "Bukit"}, {"Sumber", "Hutan", "Sabana"}};
         int[] WNIprices = {5000, 20000, 10000, 25000, 25000, 150000};
         int[] WNAprices = {5000, 20000, 10000, 25000, 200000, 300000};
@@ -84,6 +83,7 @@ public class arjuno {
                     if (EngMenuNumber == 1){
                         for (int i = 0; i < campName.length; i++){
                             System.out.print("\nCamp " + (i+1) + " :\n");
+                            
                                 for (int j = 0; j < campName[i].length; j++){
                                     System.out.print(campName[i][j] + ", ");
                                 }
@@ -164,11 +164,13 @@ public class arjuno {
                 }
             } while (choice.equalsIgnoreCase("y"));
             }
+
     if (language.equals("2")){
         do {
             IndoMenu(language);
             System.out.println("Tuliskan nomor menu yang dituju: ");
             int IndoMenuNumber = sc.nextInt();
+            sc.nextLine();
             if (IndoMenuNumber == 1){
                         for (int i = 0; i < campName.length; i++){
                             System.out.print("\nPos " + (i+1) + " :\n");
@@ -240,16 +242,14 @@ public class arjuno {
                         addedPerson++;
                         } while (addPerson.equalsIgnoreCase("y"));
                         System.out.println("Total registrasi: " + addedPerson);
-                        sc.nextLine();
                     }
-                    System.out.println("\nBalik ke menu? (y/n)");
+                System.out.println("\nBalik ke menu? (y/n)");
                 choice = sc.nextLine();
-                sc.nextLine();
                 if (choice.equalsIgnoreCase("n")){
                     System.out.println("Terimakasih! datang kembali <3");
                     break;
                 }
-                }while (choice.equalsIgnoreCase("y"));
-            }
+            } while (choice.equalsIgnoreCase("y"));
+        }
     }
 }
